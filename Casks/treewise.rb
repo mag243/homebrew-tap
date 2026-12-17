@@ -1,8 +1,8 @@
 # Written by tools/homebrew/cask.sh from tools/homebrew/treewise.rb.template in
 # mag243/treewise on every release (ADR 0033); changes made here are overwritten.
 cask "treewise" do
-  version "1.4.1,2026.1206.225102"
-  sha256 "dc1f9055b1dae7dbc224317836a716c2e288735587f679ff1b06a9c5d524e3f3"
+  version "1.5.0,2026.1217.081702"
+  sha256 "ed28c4b7e56f57dd0c3aea6f889faa0afe43f6a3a5bdd0a68f42ae40d72256fb"
 
   url "https://github.com/mag243/treewise/releases/download/v#{version.csv.first}/Treewise-#{version.csv.first}-#{version.csv.second}.zip"
   name "Treewise"
